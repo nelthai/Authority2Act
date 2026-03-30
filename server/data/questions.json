@@ -1,0 +1,306 @@
+[
+  {
+    "id": "iam_01",
+    "category": "Identity & Access",
+    "order": 1,
+    "text": "Are we authorised to reset a user's password?",
+    "products": ["entra", "okta"],
+    "help_text": "Applies when a user account is suspected compromised."
+  },
+  {
+    "id": "iam_02",
+    "category": "Identity & Access",
+    "order": 2,
+    "text": "Are we authorised to disable / lock a user account?",
+    "products": ["entra", "okta"],
+    "help_text": "Used to prevent further access by a compromised or malicious account."
+  },
+  {
+    "id": "iam_03",
+    "category": "Identity & Access",
+    "order": 3,
+    "text": "Are we authorised to enable / unlock a user account?",
+    "products": ["entra", "okta"],
+    "help_text": "Used to restore access after investigation confirms account is safe."
+  },
+  {
+    "id": "iam_04",
+    "category": "Identity & Access",
+    "order": 4,
+    "text": "Are we authorised to force MFA re-enrolment for a user?",
+    "products": ["entra", "okta"],
+    "help_text": "Required when MFA tokens may have been compromised."
+  },
+  {
+    "id": "iam_05",
+    "category": "Identity & Access",
+    "order": 5,
+    "text": "Are we authorised to revoke all active sessions for a user?",
+    "products": ["entra", "okta"],
+    "help_text": "Forces re-authentication across all devices and applications."
+  },
+  {
+    "id": "iam_06",
+    "category": "Identity & Access",
+    "order": 6,
+    "text": "Are we authorised to block sign-in for a user?",
+    "products": ["entra", "okta"],
+    "help_text": "Prevents all authentication attempts for the targeted account."
+  },
+  {
+    "id": "iam_07",
+    "category": "Identity & Access",
+    "order": 7,
+    "text": "Are we authorised to modify group or role membership?",
+    "products": ["entra", "okta"],
+    "help_text": "Adjusting permissions or group membership during an incident."
+  },
+  {
+    "id": "iam_08",
+    "category": "Identity & Access",
+    "order": 8,
+    "text": "Are we authorised to create a temporary account for incident response purposes?",
+    "products": ["entra", "okta"],
+    "help_text": "Creating short-lived accounts for investigation or remediation."
+  },
+  {
+    "id": "iam_09",
+    "category": "Identity & Access",
+    "order": 9,
+    "text": "Are we authorised to delete a user account?",
+    "products": ["entra", "okta"],
+    "help_text": "Permanent removal of a user account — typically a last resort."
+  },
+  {
+    "id": "edr_01",
+    "category": "Endpoint Security",
+    "order": 10,
+    "text": "Are we authorised to isolate / network-contain a host?",
+    "products": ["mde", "crowdstrike", "sentinelone"],
+    "help_text": "Prevents lateral movement by cutting network access for the endpoint."
+  },
+  {
+    "id": "edr_02",
+    "category": "Endpoint Security",
+    "order": 11,
+    "text": "Are we authorised to release a host from network containment?",
+    "products": ["mde", "crowdstrike", "sentinelone"],
+    "help_text": "Restores network access after investigation or remediation."
+  },
+  {
+    "id": "edr_03",
+    "category": "Endpoint Security",
+    "order": 12,
+    "text": "Are we authorised to kill a malicious process?",
+    "products": ["mde", "crowdstrike", "sentinelone"],
+    "help_text": "Terminates an active malicious or suspicious process on the endpoint."
+  },
+  {
+    "id": "edr_04",
+    "category": "Endpoint Security",
+    "order": 13,
+    "text": "Are we authorised to quarantine a suspicious file?",
+    "products": ["mde", "crowdstrike", "sentinelone"],
+    "help_text": "Moves a file to quarantine to prevent execution while preserving evidence."
+  },
+  {
+    "id": "edr_05",
+    "category": "Endpoint Security",
+    "order": 14,
+    "text": "Are we authorised to delete a file from an endpoint?",
+    "products": ["mde", "crowdstrike", "sentinelone"],
+    "help_text": "Permanently removes a malicious or unwanted file from the device."
+  },
+  {
+    "id": "edr_06",
+    "category": "Endpoint Security",
+    "order": 15,
+    "text": "Are we authorised to run a full antivirus / EDR scan?",
+    "products": ["mde", "crowdstrike", "sentinelone"],
+    "help_text": "Initiates a comprehensive scan of the endpoint for threats."
+  },
+  {
+    "id": "edr_07",
+    "category": "Endpoint Security",
+    "order": 16,
+    "text": "Are we authorised to execute remote scripts or commands via live response?",
+    "products": ["mde", "crowdstrike", "sentinelone"],
+    "help_text": "Runs investigative or remediation scripts directly on the endpoint."
+  },
+  {
+    "id": "edr_08",
+    "category": "Endpoint Security",
+    "order": 17,
+    "text": "Are we authorised to collect forensic evidence (memory dump, investigation package)?",
+    "products": ["mde", "crowdstrike", "sentinelone"],
+    "help_text": "Gathers volatile and non-volatile forensic artefacts for analysis."
+  },
+  {
+    "id": "edr_09",
+    "category": "Endpoint Security",
+    "order": 18,
+    "text": "Are we authorised to offboard / remove a device from management?",
+    "products": ["mde", "crowdstrike", "sentinelone"],
+    "help_text": "Removes the endpoint from the EDR management console."
+  },
+  {
+    "id": "edr_10",
+    "category": "Endpoint Security",
+    "order": 19,
+    "text": "Are we authorised to roll back endpoint changes?",
+    "products": ["sentinelone"],
+    "help_text": "SentinelOne-specific feature to revert endpoint to pre-incident state."
+  },
+  {
+    "id": "email_01",
+    "category": "Email Security",
+    "order": 20,
+    "text": "Are we authorised to access and read email messages?",
+    "products": ["o365"],
+    "help_text": "Reading email content during phishing or BEC investigations."
+  },
+  {
+    "id": "email_02",
+    "category": "Email Security",
+    "order": 21,
+    "text": "Are we authorised to search email across mailboxes?",
+    "products": ["o365"],
+    "help_text": "Cross-mailbox search to determine the scope of a phishing campaign."
+  },
+  {
+    "id": "email_03",
+    "category": "Email Security",
+    "order": 22,
+    "text": "Are we authorised to soft-delete email messages?",
+    "products": ["o365"],
+    "help_text": "Moves messages to Deleted Items — recoverable by the user."
+  },
+  {
+    "id": "email_04",
+    "category": "Email Security",
+    "order": 23,
+    "text": "Are we authorised to hard-delete / purge email messages (unrecoverable)?",
+    "products": ["o365"],
+    "help_text": "Permanently removes messages — cannot be recovered by the user."
+  },
+  {
+    "id": "email_05",
+    "category": "Email Security",
+    "order": 24,
+    "text": "Are we authorised to block a sender or domain?",
+    "products": ["o365"],
+    "help_text": "Adds senders or domains to the organisation block list."
+  },
+  {
+    "id": "email_06",
+    "category": "Email Security",
+    "order": 25,
+    "text": "Are we authorised to create or modify mail flow rules?",
+    "products": ["o365"],
+    "help_text": "Transport rules to redirect, block, or flag specific mail patterns."
+  },
+  {
+    "id": "email_07",
+    "category": "Email Security",
+    "order": 26,
+    "text": "Are we authorised to disable a mailbox?",
+    "products": ["o365"],
+    "help_text": "Prevents all mail delivery to a compromised mailbox."
+  },
+  {
+    "id": "email_08",
+    "category": "Email Security",
+    "order": 27,
+    "text": "Are we authorised to export mailbox contents for investigation?",
+    "products": ["o365"],
+    "help_text": "Exports mailbox data (PST or compliance export) for forensic review."
+  },
+  {
+    "id": "cloud_01",
+    "category": "Cloud & SaaS",
+    "order": 28,
+    "text": "Are we authorised to revoke third-party OAuth app permissions?",
+    "products": ["entra", "o365", "okta"],
+    "help_text": "Removes consent grants for potentially malicious third-party applications."
+  },
+  {
+    "id": "cloud_02",
+    "category": "Cloud & SaaS",
+    "order": 29,
+    "text": "Are we authorised to disable a third-party app integration?",
+    "products": ["entra", "o365", "okta"],
+    "help_text": "Blocks a specific application from accessing organisational data."
+  },
+  {
+    "id": "cloud_03",
+    "category": "Cloud & SaaS",
+    "order": 30,
+    "text": "Are we authorised to review user audit and sign-in logs?",
+    "products": ["entra", "o365", "okta"],
+    "help_text": "Accessing audit trails and sign-in activity for investigation."
+  },
+  {
+    "id": "cloud_04",
+    "category": "Cloud & SaaS",
+    "order": 31,
+    "text": "Are we authorised to enable or modify conditional access policies?",
+    "products": ["entra", "okta"],
+    "help_text": "Adjusting access policies to restrict or enforce controls during an incident."
+  },
+  {
+    "id": "cloud_05",
+    "category": "Cloud & SaaS",
+    "order": 32,
+    "text": "Are we authorised to reset application credentials or secrets?",
+    "products": ["entra", "o365", "okta"],
+    "help_text": "Rotating compromised app secrets, certificates, or API keys."
+  },
+  {
+    "id": "gov_01",
+    "category": "Governance & Escalation",
+    "order": 33,
+    "text": "Are we authorised to take response actions without prior notification at P1 (Critical) severity?",
+    "products": [],
+    "help_text": "Allows SOC to act immediately during critical incidents without waiting for customer approval."
+  },
+  {
+    "id": "gov_02",
+    "category": "Governance & Escalation",
+    "order": 34,
+    "text": "Are we authorised to take response actions without prior notification at P2 (High) severity?",
+    "products": [],
+    "help_text": "Allows SOC to act during high-severity incidents without waiting for customer approval."
+  },
+  {
+    "id": "gov_03",
+    "category": "Governance & Escalation",
+    "order": 35,
+    "text": "Are we authorised to take response actions only within agreed change windows?",
+    "products": [],
+    "help_text": "Restricts non-emergency actions to pre-agreed maintenance windows."
+  },
+  {
+    "id": "gov_04",
+    "category": "Governance & Escalation",
+    "order": 36,
+    "text": "Should we escalate to customer for approval before acting (when answer is conditional)?",
+    "products": [],
+    "help_text": "Defines the default escalation behaviour for conditional authorisations."
+  },
+  {
+    "id": "gov_05",
+    "category": "Governance & Escalation",
+    "order": 37,
+    "text": "Should we notify the customer within 1 hour of an action taken?",
+    "products": [],
+    "help_text": "Sets a 1-hour SLA for post-action customer notification."
+  },
+  {
+    "id": "gov_06",
+    "category": "Governance & Escalation",
+    "order": 38,
+    "text": "Should we notify the customer within 4 hours of an action taken?",
+    "products": [],
+    "help_text": "Sets a 4-hour SLA for post-action customer notification."
+  }
+]
